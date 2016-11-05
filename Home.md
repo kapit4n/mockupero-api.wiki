@@ -5,15 +5,33 @@ Welcome to the mockupero api wiki!
 
 
 # API resources
-## GET
-* /user
-* /project
-* /logout
-
-## POST
-* /user
-* /project
-* /login
-* /logout
-* /signup
-
+## /user
+Method:GET
+Description: Return the list of the users
+## /project
+Method:GET
+Description: Return the list of projects
+## /mockup
+Method:GET
+Description: Return the list of mockups
+## /mockupItem
+* Method:GET
+* Description: Return the list of mockup details
+## /permission
+* Method:GET
+* Description: Return the list of permissions
+## /projectShare
+* Method:GET
+* Description: Return the relation between user and project
+## /mockupVersion
+* Method:GET
+* Description: Return the mockup version list
+## /loginLog
+* Method:GET
+* Description: Return the login log list
+## /project/count
+* Method:GET
+* Description: Return the total count of project
+## /project/projectPermission
+* Method:GET
+* Description: Return the users that have the permission over a project
